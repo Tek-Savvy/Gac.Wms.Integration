@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "Gac.Wms.Api": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:51746/;http://localhost:51747"
+    }
+  }
+}
